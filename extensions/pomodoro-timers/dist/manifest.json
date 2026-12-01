@@ -1,0 +1,8 @@
+{
+  "id": "pomodoro-timers",
+  "name": "Pomodoro & Timers",
+  "keyword": "timer",
+  "description": "Start Pomodoro sessions or natural-language countdown timers like '10m tea', '90s planks', or '1h laundry' using Android's native Clock intent.",
+  "icon": "refresh",
+  "permissions": ["storage"]
+}

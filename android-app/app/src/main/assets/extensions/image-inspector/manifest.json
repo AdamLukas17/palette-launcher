@@ -1,0 +1,8 @@
+{
+  "id": "image-inspector",
+  "name": "Image & Export Inspector",
+  "keyword": "img",
+  "description": "Inspect recent local images from Downloads, Screenshots, and Pictures with format badges, size optimization tips, Eyedropper handoff, and HTML snippets.",
+  "icon": "image",
+  "permissions": ["system", "clipboard"]
+}

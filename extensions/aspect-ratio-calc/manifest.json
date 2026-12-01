@@ -1,0 +1,7 @@
+{
+  "id": "aspect-ratio-calc",
+  "name": "Aspect Ratio & Crop Calculator",
+  "keyword": "ratio",
+  "description": "Simplify dimensions to aspect ratios, calculate scaled crop sizes, and copy CSS aspect-ratio snippets",
+  "permissions": ["clipboard"]
+}

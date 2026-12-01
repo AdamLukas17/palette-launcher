@@ -1,0 +1,8 @@
+{
+  "id": "dev-toolbox",
+  "name": "Dev Toolbox",
+  "keyword": "dev",
+  "description": "Instant JSON pretty-print/minify, pure-JS Base64 encode/decode, URL encode/decode, and JWT payload decoder from query or clipboard.",
+  "icon": "code",
+  "permissions": ["clipboard"]
+}

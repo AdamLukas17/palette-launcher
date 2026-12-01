@@ -1,0 +1,9 @@
+{
+  "id": "package-search",
+  "name": "Package Search",
+  "keyword": "pkg",
+  "description": "Live package registry search across npm, PyPI (py), Maven Central (mvn), and crates.io (rs) with install commands and previews.",
+  "icon": "code",
+  "permissions": ["network", "clipboard"],
+  "allowedDomains": ["registry.npmjs.org", "pypi.org", "search.maven.org", "crates.io"]
+}

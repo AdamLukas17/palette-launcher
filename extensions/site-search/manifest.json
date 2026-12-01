@@ -1,0 +1,8 @@
+{
+  "id": "site-search",
+  "name": "Site Search",
+  "keyword": "site",
+  "description": "Direct search launcher for Amazon, Reddit, Google Maps, Spotify, Drive, Gmail, IMDb, Scholar, and custom sites.",
+  "icon": "public",
+  "permissions": ["storage", "clipboard"]
+}

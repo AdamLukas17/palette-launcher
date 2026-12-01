@@ -1,0 +1,8 @@
+{
+  "id": "text-formatter",
+  "name": "Text Formatter",
+  "keyword": "fmt",
+  "description": "Transform typed or clipboard text with live Markdown previews: case conversion, PDF line-break cleanup, sorting, deduplication, bullets, and reading stats.",
+  "icon": "description",
+  "permissions": ["clipboard"]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "quick-tasks",
+  "name": "Quick Tasks",
+  "keyword": "todo",
+  "description": "Fast persistent checklist backed by local storage. Add tasks, toggle completion with Enter, and clear completed items.",
+  "icon": "description",
+  "permissions": ["storage"]
+}

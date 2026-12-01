@@ -1,0 +1,8 @@
+{
+  "id": "text-snippets",
+  "name": "Text Snippets",
+  "keyword": "snip",
+  "description": "Reusable text templates with persistent storage. Search snippets, add new ones with 'snip add title | body', or save from clipboard.",
+  "icon": "notes",
+  "permissions": ["storage", "clipboard"]
+}

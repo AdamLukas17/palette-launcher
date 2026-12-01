@@ -1,0 +1,9 @@
+{
+  "id": "currency-converter",
+  "name": "Currency Converter",
+  "keyword": "fx",
+  "description": "Live foreign exchange currency converter with local caching and offline fallback. Try 'fx 150 usd to eur' or 'fx 50 gbp'.",
+  "icon": "swap_horiz",
+  "permissions": ["network", "storage", "clipboard"],
+  "allowedDomains": ["open.er-api.com"]
+}

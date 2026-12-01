@@ -1,0 +1,8 @@
+{
+  "id": "url-cleaner",
+  "name": "URL Cleaner",
+  "keyword": "clean",
+  "description": "Strip tracking parameters (utm_*, fbclid, gclid, si, igshid, and more) from typed or clipboard URLs with a before/after diff.",
+  "icon": "public",
+  "permissions": ["clipboard"]
+}

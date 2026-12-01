@@ -1,0 +1,8 @@
+{
+  "id": "wcag-contrast",
+  "name": "WCAG Contrast Checker",
+  "keyword": "contrast",
+  "description": "Check exact WCAG 2.1 contrast ratios for color pairs, AA/AAA compliance, and auto-suggested closest passing shades",
+  "icon": "contrast",
+  "permissions": ["clipboard"]
+}

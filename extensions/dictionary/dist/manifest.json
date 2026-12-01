@@ -1,0 +1,9 @@
+{
+  "id": "dictionary",
+  "name": "Dictionary",
+  "keyword": "def",
+  "description": "Live English dictionary with phonetics, parts of speech, usage examples, synonyms, and Wiktionary lookup.",
+  "icon": "menu_book",
+  "permissions": ["network", "clipboard"],
+  "allowedDomains": ["api.dictionaryapi.dev"]
+}

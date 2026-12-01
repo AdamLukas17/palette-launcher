@@ -1,0 +1,8 @@
+{
+  "id": "date-countdown",
+  "name": "Date & Countdown",
+  "keyword": "date",
+  "description": "Natural date math calculator and pinned personal countdowns with weekday, ISO week number, and day-of-year details.",
+  "icon": "calculate",
+  "permissions": ["storage", "clipboard"]
+}

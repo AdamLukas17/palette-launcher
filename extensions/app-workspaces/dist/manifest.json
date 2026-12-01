@@ -1,0 +1,8 @@
+{
+  "id": "app-workspaces",
+  "name": "App Workspaces",
+  "keyword": "ws",
+  "description": "Launch multi-tab desktop workspace bundles in one keystroke, with starter presets and custom saved workspaces.",
+  "icon": "apps",
+  "permissions": ["storage", "system"]
+}

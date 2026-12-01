@@ -1,0 +1,8 @@
+{
+  "id": "focus-soundscapes",
+  "name": "Focus Soundscapes",
+  "keyword": "focus",
+  "description": "Curated ambient focus soundscapes, 25-minute Pomodoro focus timer, and Do Not Disturb settings for distraction-free deep work.",
+  "icon": "volume",
+  "permissions": ["system"]
+}

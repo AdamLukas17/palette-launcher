@@ -1,0 +1,12 @@
+{
+  "name": "@gbook-launcher/ext-quick-notes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node ../../packages/api/bin/build-ext.mjs ."
+  },
+  "devDependencies": {
+    "@gbook-launcher/api": "file:../../packages/api"
+  }
+}

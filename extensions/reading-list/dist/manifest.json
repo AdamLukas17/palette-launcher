@@ -1,0 +1,8 @@
+{
+  "id": "reading-list",
+  "name": "Reading List",
+  "keyword": "read",
+  "description": "Save-for-later article and link manager backed by local storage with clipboard capture, search, and one-keystroke archiving.",
+  "icon": "menu_book",
+  "permissions": ["clipboard", "storage"]
+}

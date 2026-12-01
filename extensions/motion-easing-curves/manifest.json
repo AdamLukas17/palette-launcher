@@ -1,0 +1,7 @@
+{
+  "id": "motion-easing-curves",
+  "name": "Easing Curves & Spring Motion",
+  "keyword": "ease",
+  "description": "Searchable motion design cheatsheet for Material 3 Expressive, Apple/iOS Springs, and CSS easing curves with cubic-bezier, Jetpack Compose, and SwiftUI snippets.",
+  "permissions": ["clipboard"]
+}

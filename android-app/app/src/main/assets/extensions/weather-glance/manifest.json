@@ -1,0 +1,9 @@
+{
+  "id": "weather-glance",
+  "name": "Weather Glance",
+  "keyword": "wx",
+  "description": "Live weather and 5-day forecast via Open-Meteo with °F/°C, wind, humidity, and pinned home city support.",
+  "icon": "brightness",
+  "permissions": ["network", "storage", "clipboard"],
+  "allowedDomains": ["geocoding-api.open-meteo.com", "api.open-meteo.com"]
+}

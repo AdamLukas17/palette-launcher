@@ -1,0 +1,8 @@
+{
+  "id": "emoji-picker",
+  "name": "Emoji & Symbols",
+  "keyword": "emoji",
+  "description": "Fast offline catalog of emojis, arrows, keyboard glyphs, checkmarks, punctuation, and math symbols with fuzzy search and instant copy.",
+  "icon": "palette",
+  "permissions": ["clipboard"]
+}

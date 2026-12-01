@@ -1,0 +1,7 @@
+{
+  "id": "device-frames",
+  "name": "Device & Social Frame Sizes",
+  "keyword": "frames",
+  "description": "Searchable cheatsheet of exact pixel/dp dimensions, aspect ratios, and safe areas for devices, social media, and app stores",
+  "permissions": ["clipboard"]
+}

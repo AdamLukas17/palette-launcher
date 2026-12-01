@@ -1,0 +1,7 @@
+{
+  "id": "color-picker",
+  "name": "Color Picker",
+  "keyword": "color",
+  "description": "Pick colors from your screen with a live eyedropper loupe, copy HEX/RGB/HSL, and inspect shades",
+  "permissions": ["storage", "clipboard"]
+}

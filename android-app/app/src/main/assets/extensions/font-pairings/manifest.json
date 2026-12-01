@@ -1,0 +1,8 @@
+{
+  "id": "font-pairings",
+  "name": "Google Fonts Pairings",
+  "keyword": "font",
+  "description": "Curated library of 20 Display + Body + Mono Google Fonts pairings by vibe. Copy HTML <link>, CSS @import, font-family stacks, or open on fonts.google.com.",
+  "icon": "font_download",
+  "permissions": ["clipboard"]
+}

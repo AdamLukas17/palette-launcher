@@ -1,0 +1,13 @@
+{
+  "name": "gbook-launcher-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open-source Command Palette for Android laptops & Googlebook OS",
+  "scripts": {
+    "install:api": "npm --prefix packages/api install --no-bin-links",
+    "build:github-search": "node packages/api/bin/build-ext.mjs extensions/github-search",
+    "build:quick-notes": "node packages/api/bin/build-ext.mjs extensions/quick-notes",
+    "build:extensions": "node packages/api/bin/build-all.mjs",
+    "typecheck": "node packages/api/node_modules/typescript/bin/tsc -p packages/api/tsconfig.json --noEmit && node packages/api/node_modules/typescript/bin/tsc -p extensions/github-search/tsconfig.json --noEmit && node packages/api/node_modules/typescript/bin/tsc -p extensions/quick-notes/tsconfig.json --noEmit"
+  }
+}

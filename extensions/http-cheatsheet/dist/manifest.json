@@ -1,0 +1,8 @@
+{
+  "id": "http-cheatsheet",
+  "name": "HTTP, Git & Cron Cheatsheet",
+  "keyword": "http",
+  "description": "Offline developer reference for HTTP status codes (1xx–5xx), essential Git workflows, and Cron expressions with copyable examples.",
+  "icon": "code",
+  "permissions": ["clipboard"]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "quick-contacts",
+  "name": "Quick Contacts",
+  "keyword": "msg",
+  "description": "Save VIP contacts locally and jump straight into Email, SMS, WhatsApp, or Phone dialer — or compose directly from any email or number.",
+  "icon": "public",
+  "permissions": ["storage", "clipboard"]
+}

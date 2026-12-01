@@ -1,0 +1,8 @@
+{
+  "id": "screen-presets",
+  "name": "Screen Presets",
+  "keyword": "screen",
+  "description": "One-tap display, brightness, Night Light, Cast, Dark Theme & Accessibility shortcuts with live display specs.",
+  "icon": "brightness",
+  "permissions": ["system"]
+}

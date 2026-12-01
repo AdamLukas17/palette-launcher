@@ -1,0 +1,8 @@
+{
+  "id": "uuid-password-gen",
+  "name": "ID, Password & Hash Gen",
+  "keyword": "gen",
+  "description": "Generate UUIDv4, ULID-style sortable IDs, strong 16/24-char passwords, 4-word passphrases, hex tokens, and pure-JS SHA-256 hashes.",
+  "icon": "code",
+  "permissions": ["clipboard"]
+}

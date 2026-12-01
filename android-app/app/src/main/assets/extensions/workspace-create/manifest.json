@@ -1,0 +1,8 @@
+{
+  "id": "workspace-create",
+  "name": "Workspace Create",
+  "keyword": "new",
+  "description": "One-keystroke creators for Google Workspace documents, meetings, notes, Figma files, GitHub repos, and Notion pages.",
+  "icon": "description",
+  "permissions": ["clipboard"]
+}

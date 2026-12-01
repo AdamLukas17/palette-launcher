@@ -1,0 +1,26 @@
+{
+  "name": "@gbook-launcher/api",
+  "version": "1.0.0",
+  "description": "TypeScript Plugin SDK and esbuild bundler for Googlebook OS Command Palette",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "bin": {
+    "gbook-build-ext": "./bin/build-ext.mjs"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

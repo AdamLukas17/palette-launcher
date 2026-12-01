@@ -1,0 +1,8 @@
+{
+  "id": "quick-replies",
+  "name": "Quick Replies",
+  "keyword": "reply",
+  "description": "Everyday message and email reply templates with one-key Copy, Android Share/Email send, and custom template persistence.",
+  "icon": "notes",
+  "permissions": ["storage", "clipboard"]
+}

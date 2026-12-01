@@ -1,0 +1,7 @@
+{
+  "id": "glassmorphism-tokens",
+  "name": "Glassmorphism & Radius Tokens",
+  "keyword": "glass",
+  "description": "Curated frosted-glass recipes (backdrop blur, opacity, saturation, specular borders) and a live Concentric Border Radius Calculator for CSS and Compose.",
+  "permissions": ["clipboard"]
+}

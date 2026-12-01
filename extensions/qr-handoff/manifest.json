@@ -1,0 +1,8 @@
+{
+  "id": "qr-handoff",
+  "name": "QR & Device Handoff",
+  "keyword": "qr",
+  "description": "Turn typed text, URLs, or your clipboard into a clean handoff card with Android Share, QR code image, and quick copy.",
+  "icon": "public",
+  "permissions": ["clipboard"]
+}

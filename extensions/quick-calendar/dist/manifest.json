@@ -1,0 +1,8 @@
+{
+  "id": "quick-calendar",
+  "name": "Quick Calendar",
+  "keyword": "cal",
+  "description": "Natural-language calendar event creator with native Android Calendar intent support and quick Google Calendar shortcuts.",
+  "icon": "description",
+  "permissions": ["clipboard"]
+}

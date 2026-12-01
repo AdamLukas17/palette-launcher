@@ -1,0 +1,8 @@
+{
+  "id": "quick-bookmarks",
+  "name": "Quick Bookmarks",
+  "keyword": "bm",
+  "description": "Personal bookmark launcher persisted in local storage with fuzzy search, clipboard URL capture, and 'bm add <title> | <url>'.",
+  "icon": "public",
+  "permissions": ["storage", "clipboard"]
+}

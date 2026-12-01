@@ -1,0 +1,8 @@
+{
+  "id": "world-clock",
+  "name": "World Clock",
+  "keyword": "tz",
+  "description": "Live world times across major cities with DST-aware UTC math, city pinning, and natural time conversions like '3pm PST to Tokyo'.",
+  "icon": "public",
+  "permissions": ["storage", "clipboard"]
+}

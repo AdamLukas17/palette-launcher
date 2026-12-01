@@ -1,0 +1,8 @@
+{
+  "id": "material3-tonal",
+  "name": "Material 3 Tonal Palette",
+  "keyword": "m3",
+  "description": "Generate Material 3 Light & Dark color schemes and tonal palettes from any brand seed with Compose, CSS, and JSON export",
+  "icon": "auto_awesome",
+  "permissions": ["clipboard"]
+}

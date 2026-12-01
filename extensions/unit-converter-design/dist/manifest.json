@@ -1,0 +1,7 @@
+{
+  "id": "unit-converter-design",
+  "name": "DP / PX / REM / PT Converter",
+  "keyword": "px",
+  "description": "Convert between px, Android dp across mdpi–xxxhdpi, CSS rem (16px base), pt (72dpi), and print mm/in at 300 DPI",
+  "permissions": ["clipboard"]
+}

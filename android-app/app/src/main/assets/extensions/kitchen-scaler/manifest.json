@@ -1,0 +1,8 @@
+{
+  "id": "kitchen-scaler",
+  "name": "Kitchen Scaler",
+  "keyword": "cook",
+  "description": "Recipe measurement converter and scaler with real ingredient density tables, oven temperatures, and 0.5x-3x scaling charts.",
+  "icon": "swap_horiz",
+  "permissions": ["clipboard"]
+}

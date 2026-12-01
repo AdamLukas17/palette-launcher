@@ -1,0 +1,8 @@
+{
+  "id": "package-flight-tracker",
+  "name": "Package & Flight Tracker",
+  "keyword": "track",
+  "description": "Auto-detect UPS, FedEx, USPS, DHL, Amazon packages and flight numbers, save locally, and open live status.",
+  "icon": "public",
+  "permissions": ["storage", "clipboard"]
+}

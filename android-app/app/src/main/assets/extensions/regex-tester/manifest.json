@@ -1,0 +1,8 @@
+{
+  "id": "regex-tester",
+  "name": "Regex Tester",
+  "keyword": "re",
+  "description": "Live regular expression tester against clipboard or inline sample ('<pattern> :: <sample>'), plus a library of common ready-to-copy regex patterns.",
+  "icon": "code",
+  "permissions": ["clipboard"]
+}

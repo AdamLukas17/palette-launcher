@@ -1,0 +1,8 @@
+{
+  "id": "unix-timestamp",
+  "name": "Unix Timestamp",
+  "keyword": "ts",
+  "description": "View current Unix epoch (seconds/ms) and ISO-8601, or convert between epoch numbers, ISO dates, and relative time.",
+  "icon": "calculate",
+  "permissions": ["clipboard"]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Palette</string>
+    <string name="color_picker_accessibility_label">Palette Color Picker</string>
+    <string name="color_picker_accessibility_summary">Instant single-frame eyedropper on your active display</string>
+    <string name="color_picker_accessibility_description">Used exclusively by Palette\'s Color Picker to capture one temporary frame in memory on your active display when you launch the eyedropper. Does not read keystrokes, text, or window contents.</string>
+</resources>

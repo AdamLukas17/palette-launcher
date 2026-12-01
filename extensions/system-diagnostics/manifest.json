@@ -1,0 +1,8 @@
+{
+  "id": "system-diagnostics",
+  "name": "System Diagnostics",
+  "keyword": "sys",
+  "description": "Live hardware dashboard showing battery, storage, RAM, display specs, network, and OS info with Markdown export and settings deep links.",
+  "icon": "battery",
+  "permissions": ["system", "clipboard"]
+}

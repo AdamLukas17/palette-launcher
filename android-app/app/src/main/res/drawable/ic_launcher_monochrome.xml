@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome Pixel pill silhouette with orb, bar, and cursor knocked out -->
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M37,43 L71,43 A11,11 0 0,1 71,65 L37,65 A11,11 0 0,1 37,43 Z M37,48 A6,6 0 1,0 37,60 A6,6 0 1,0 37,48 Z M50,52 L65,52 A2,2 0 0,1 65,56 L50,56 A2,2 0 0,1 50,52 Z M71.2,49.5 A1.2,1.2 0 0,1 72.4,50.7 L72.4,57.3 A1.2,1.2 0 0,1 71.2,58.5 A1.2,1.2 0 0,1 70,57.3 L70,50.7 A1.2,1.2 0 0,1 71.2,49.5 Z" />
+</vector>

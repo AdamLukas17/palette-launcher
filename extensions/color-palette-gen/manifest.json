@@ -1,0 +1,8 @@
+{
+  "id": "color-palette-gen",
+  "name": "Palette & Harmony Generator",
+  "keyword": "pal",
+  "description": "Generate full 50–950 Tailwind/Material shade scales and color harmonies with CSS, Tailwind, and Compose exports",
+  "icon": "palette",
+  "permissions": ["clipboard"]
+}

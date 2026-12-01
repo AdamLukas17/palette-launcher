@@ -1,0 +1,8 @@
+{
+  "id": "type-scale-gen",
+  "name": "Type Scale Generator",
+  "keyword": "type",
+  "description": "Generate modular typographic scales (Minor Second to Golden Ratio) in px/rem with line-height, tracking, CSS :root variables, and Jetpack Compose Typography.",
+  "icon": "text_fields",
+  "permissions": ["clipboard"]
+}

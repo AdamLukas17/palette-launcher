@@ -1,0 +1,9 @@
+{
+  "id": "wikipedia-reader",
+  "name": "Wikipedia Reader",
+  "keyword": "wiki",
+  "description": "Search Wikipedia articles with live full-extract summaries right in the preview pane and instant browser/copy actions.",
+  "icon": "menu_book",
+  "permissions": ["network", "clipboard"],
+  "allowedDomains": ["en.wikipedia.org"]
+}

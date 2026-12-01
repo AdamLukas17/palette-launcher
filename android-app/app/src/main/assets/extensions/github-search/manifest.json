@@ -1,0 +1,17 @@
+{
+  "id": "github-search",
+  "name": "GitHub Search",
+  "keyword": "gh",
+  "description": "Search GitHub repositories with live star counts, languages, Markdown previews, and quick clone actions.",
+  "icon": "code",
+  "permissions": ["network", "clipboard"],
+  "allowedDomains": ["api.github.com", "raw.githubusercontent.com"],
+  "preferences": [
+    {
+      "key": "github_token",
+      "title": "GitHub Personal Access Token (optional, increases rate limit)",
+      "type": "password",
+      "required": false
+    }
+  ]
+}

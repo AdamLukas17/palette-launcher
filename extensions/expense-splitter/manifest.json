@@ -1,0 +1,8 @@
+{
+  "id": "expense-splitter",
+  "name": "Expense Splitter",
+  "keyword": "spend",
+  "description": "Quick expense logger and bill splitter with tip tables, monthly totals, and CSV export.",
+  "icon": "calculate",
+  "permissions": ["storage", "clipboard"]
+}

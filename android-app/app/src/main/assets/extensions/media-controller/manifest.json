@@ -1,0 +1,8 @@
+{
+  "id": "media-controller",
+  "name": "Media Controller",
+  "keyword": "play",
+  "description": "Instant keyboard media playback and volume controls for active audio and video streams.",
+  "icon": "play_circle",
+  "permissions": ["system"]
+}

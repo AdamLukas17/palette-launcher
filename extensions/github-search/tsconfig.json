@@ -1,0 +1,10 @@
+{
+  "extends": "../../packages/api/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@gbook-launcher/api": ["../../packages/api/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "../../packages/api/src/index.ts"]
+}

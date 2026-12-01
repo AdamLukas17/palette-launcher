@@ -1,0 +1,8 @@
+{
+  "id": "quick-notes",
+  "name": "Quick Notes",
+  "keyword": "note",
+  "description": "Persistent Markdown scratchpad backed by local storage. Type 'note <text>' to capture ideas instantly.",
+  "icon": "notes",
+  "permissions": ["storage", "clipboard"]
+}

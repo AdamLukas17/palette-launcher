@@ -1,0 +1,8 @@
+{
+  "id": "voice-memo",
+  "name": "Voice Memo",
+  "keyword": "rec",
+  "description": "Instant Android voice recorder launcher, recent audio recordings browser, audio settings, and Google Recorder web.",
+  "icon": "volume",
+  "permissions": ["system"]
+}

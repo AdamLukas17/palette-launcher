@@ -1,0 +1,7 @@
+{
+  "id": "shadow-elevation-gen",
+  "name": "Shadow & Elevation Generator",
+  "keyword": "shadow",
+  "description": "Generate layered ambient + key drop shadows for Apple, Material 3, Popovers, Modals, Insets, Colored Accent Glows, and Neo-Brutalist UI with CSS, Tailwind, and Jetpack Compose snippets.",
+  "permissions": ["clipboard"]
+}

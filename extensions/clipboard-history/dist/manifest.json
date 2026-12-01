@@ -1,0 +1,8 @@
+{
+  "id": "clipboard-history",
+  "name": "Clipboard History",
+  "keyword": "clip",
+  "description": "Auto-captures clipboard text into persistent searchable history with pinning, deduplication, and instant re-copy.",
+  "icon": "description",
+  "permissions": ["clipboard", "storage"]
+}

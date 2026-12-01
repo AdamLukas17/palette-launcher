@@ -1,0 +1,8 @@
+{
+  "id": "svg-icon-search",
+  "name": "SVG Icon & Symbol Search",
+  "keyword": "icon",
+  "description": "Offline library of 50 crisp 24×24 geometric UI icons. Copy inline SVG markup, Android VectorDrawable XML, or Jetpack Compose Icons.Rounded references.",
+  "icon": "shapes",
+  "permissions": ["clipboard"]
+}

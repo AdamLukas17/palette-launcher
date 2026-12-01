@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Centered hero Pixel-style stadium search pill -->
+    <path android:pathData="M37,43 L71,43 A11,11 0 0,1 71,65 L37,65 A11,11 0 0,1 37,43 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="82"
+                android:endY="65"
+                android:startX="26"
+                android:startY="43"
+                android:type="linear">
+                <item android:color="#FF1E293B" android:offset="0.0" />
+                <item android:color="#FF0F172A" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Prismatic 4-color orb -->
+    <path android:pathData="M37,48 A6,6 0 1,0 37,60 A6,6 0 1,0 37,48 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="43"
+                android:endY="60"
+                android:startX="31"
+                android:startY="48"
+                android:type="linear">
+                <item android:color="#FF4285F4" android:offset="0.0" />
+                <item android:color="#FFEA4335" android:offset="0.38" />
+                <item android:color="#FFFBBC05" android:offset="0.70" />
+                <item android:color="#FF34A853" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Minimal query bar -->
+    <path
+        android:fillColor="#E6E2E8F0"
+        android:pathData="M50,52 L65,52 A2,2 0 0,1 65,56 L50,56 A2,2 0 0,1 50,52 Z" />
+
+    <!-- Accent cursor -->
+    <path
+        android:fillColor="#FF60A5FA"
+        android:pathData="M71.2,49.5 A1.2,1.2 0 0,1 72.4,50.7 L72.4,57.3 A1.2,1.2 0 0,1 71.2,58.5 A1.2,1.2 0 0,1 70,57.3 L70,50.7 A1.2,1.2 0 0,1 71.2,49.5 Z" />
+</vector>

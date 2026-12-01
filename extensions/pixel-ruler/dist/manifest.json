@@ -1,0 +1,7 @@
+{
+  "id": "pixel-ruler",
+  "name": "Pixel Ruler & Spacing",
+  "keyword": "ruler",
+  "description": "Measure screen spacing, dimensions, diagonals, and dp equivalents with a live pixel ruler overlay or inline math",
+  "permissions": ["storage", "clipboard"]
+}

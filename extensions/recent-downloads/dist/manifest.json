@@ -1,0 +1,8 @@
+{
+  "id": "recent-downloads",
+  "name": "Recent Downloads",
+  "keyword": "dl",
+  "description": "Browse, filter, and open your newest Downloads, Screenshots, and Documents with file size, folder, and relative age.",
+  "icon": "folder",
+  "permissions": ["system", "clipboard"]
+}

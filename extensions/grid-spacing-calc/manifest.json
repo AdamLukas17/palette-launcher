@@ -1,0 +1,7 @@
+{
+  "id": "grid-spacing-calc",
+  "name": "Grid & Spacing Scale",
+  "keyword": "grid",
+  "description": "Compute responsive column grids, subpixel warnings, CSS Grid/Flexbox code, and 4pt/8pt spacing token scales",
+  "permissions": ["clipboard"]
+}

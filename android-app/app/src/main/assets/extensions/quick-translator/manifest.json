@@ -1,0 +1,9 @@
+{
+  "id": "quick-translator",
+  "name": "Quick Translator",
+  "keyword": "tr",
+  "description": "Instant text & clipboard translation via MyMemory API supporting es, fr, de, ja, ko, zh, pt, it, hi, ar, ru, and en.",
+  "icon": "public",
+  "permissions": ["network", "clipboard"],
+  "allowedDomains": ["api.mymemory.translated.net"]
+}

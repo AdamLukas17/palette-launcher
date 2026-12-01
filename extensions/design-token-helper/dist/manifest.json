@@ -1,0 +1,7 @@
+{
+  "id": "design-token-helper",
+  "name": "Design Token Naming Helper",
+  "keyword": "token",
+  "description": "Transform any rough UI concept into clean semantic design tokens across CSS, Material 3/Compose, Figma, Tailwind, W3C DTCG JSON, and Android XML.",
+  "permissions": ["clipboard"]
+}

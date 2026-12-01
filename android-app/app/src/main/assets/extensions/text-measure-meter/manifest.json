@@ -1,0 +1,8 @@
+{
+  "id": "text-measure-meter",
+  "name": "Line-Length & Readability Meter",
+  "keyword": "measure",
+  "description": "Analyze typed or clipboard text for typographic measure (45–75ch ideal), reading time, UI truncation fit, Flesch readability grade, and clamped copy.",
+  "icon": "straighten",
+  "permissions": ["clipboard"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ai-quick-ask",
+  "name": "AI Quick Ask",
+  "keyword": "ai",
+  "description": "Ask Gemini 2.0 Flash inline with an optional API key, or launch Gemini Web, ChatGPT, Perplexity, and Claude in one keystroke.",
+  "icon": "extension",
+  "permissions": ["network", "clipboard"],
+  "allowedDomains": ["generativelanguage.googleapis.com"],
+  "preferences": [
+    {
+      "key": "gemini_api_key",
+      "title": "Gemini API Key (optional for inline answers)",
+      "type": "password",
+      "required": false
+    }
+  ]
+}

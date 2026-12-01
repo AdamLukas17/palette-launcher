@@ -1,0 +1,8 @@
+{
+  "id": "color-blindness-sim",
+  "name": "Color Blindness Simulator",
+  "keyword": "cvd",
+  "description": "Simulate Protanopia, Deuteranopia, Tritanopia, Protanomaly, Deuteranomaly, and Achromatopsia with sRGB matrices and pair distinguishability analysis",
+  "icon": "visibility",
+  "permissions": ["clipboard"]
+}

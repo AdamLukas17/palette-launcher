@@ -1,0 +1,8 @@
+{
+  "id": "smart-placeholder",
+  "name": "Smart Placeholder Copy",
+  "keyword": "lorem",
+  "description": "Offline realistic UI mock content: names, job titles, emails, phones, addresses, SaaS KPIs, product cards, testimonials, empty states, toasts, buttons, and Lorem Ipsum.",
+  "icon": "notes",
+  "permissions": ["clipboard"]
+}

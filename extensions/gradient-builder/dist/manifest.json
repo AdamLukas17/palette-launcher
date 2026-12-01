@@ -1,0 +1,8 @@
+{
+  "id": "gradient-builder",
+  "name": "CSS & Compose Gradient Builder",
+  "keyword": "grad",
+  "description": "Build linear and radial gradients from curated presets or custom angles and colors with CSS, Tailwind, and Compose code",
+  "icon": "gradient",
+  "permissions": ["clipboard"]
+}
