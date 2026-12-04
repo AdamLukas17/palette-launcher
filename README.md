@@ -1,6 +1,27 @@
 # Palette — Command Palette for Android Laptops & Googlebook OS
 
+![Palette — Keyboard-first Command Palette for Android Laptops](docs/images/hero-banner.jpg)
+
 **Palette** is an open-source, keyboard-first Command Palette built for Android laptops and desktop-mode devices (like Googlebook OS). It features a frosted translucent floating window with real-time hardware blur, smooth spring-animated expansion, unified instant search, **63 built-in offline-first extensions**, and a live TypeScript plugin runtime.
+
+---
+
+## Visual Tour
+
+### 63 Built-In Extensions, Quick Keys & `Ctrl + K` Controls
+Browse all extensions with arrow keys, launch ★ favorites in one keypress (`Alt + 1–9`), bind custom `Alt + A–Z` Quick Keys & short aliases, and manage any extension with `Ctrl + K`.
+
+![63 Built-In Extensions & Quick Keys](docs/images/extensions-quickkeys.jpg)
+
+### 20 Offline Designer Tools & Zero-Prompt Screen Eyedropper
+Interactive visual previews for WCAG contrast, gradients, color wheels, elevation, easing curves, grids, and SVG icons — paired with a native active-display screen eyedropper (`color`) and pixel ruler (`ruler`).
+
+![20 Offline Designer Tools & Screen Eyedropper](docs/images/designer-studio.jpg)
+
+### Custom Themes & 7-Color Icon Palette Studio
+Subtle semantic icon coloring across 7 result types with 6 curated presets, 1-tap palette generation/shuffle, custom Hex & Hue/Saturation pickers, and saved custom palettes.
+
+![Make It Yours — Custom 7-Color Icon Palette Studio](docs/images/themes-icon-palettes.jpg)
 
 ---
 

@@ -15,6 +15,7 @@ palette-launcher/
 ├── SECURITY.md                        # Vulnerability disclosure & security architecture
 ├── LICENSE                            # MIT License
 ├── .gitignore                         # Protects keystores, local.properties, APKs, build artifacts
+├── docs/images/                       # README & social showcase graphics (16:9)
 ├── package.json                       # Root npm scripts (`build:extensions`)
 ├── packages/
 │   └── api/                           # @gbook-launcher/api TypeScript SDK & esbuild bundler
